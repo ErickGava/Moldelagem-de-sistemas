@@ -1,0 +1,158 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" version="28.1.1">
+  <diagram name="Página-1" id="2lVLZa-FsqcLO-E4uUjr">
+    <mxGraphModel dx="3420" dy="2596" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-3" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-1" target="Mh_hcHjUJMdwgrzeOvnY-2">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="90" y="20" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-1" value="&lt;font style=&quot;font-size: 26px;&quot;&gt;início&lt;/font&gt;" style="ellipse;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-100" y="-320" width="200" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-5" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0.5;exitY=1;exitDx=0;exitDy=0;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-29" target="Mh_hcHjUJMdwgrzeOvnY-4">
+          <mxGeometry relative="1" as="geometry">
+            <mxPoint x="170" y="150" as="sourcePoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-25" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-2" target="Mh_hcHjUJMdwgrzeOvnY-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-26" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-2" target="Mh_hcHjUJMdwgrzeOvnY-24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-30" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-2" target="Mh_hcHjUJMdwgrzeOvnY-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-2" value="pessoas abrem o aplicativo" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-60" y="-170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-7" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-4" target="Mh_hcHjUJMdwgrzeOvnY-6">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-4" value="procuram algo que desejam" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-34" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-6" target="Mh_hcHjUJMdwgrzeOvnY-33">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-6" value="fazem o pedido" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="90" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-11" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-8" target="Mh_hcHjUJMdwgrzeOvnY-10">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-8" value="a loja é avisada" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="90" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-43" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-10" target="Mh_hcHjUJMdwgrzeOvnY-42">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-10" value="preparam o pedido" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="170" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-15" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-12" target="Mh_hcHjUJMdwgrzeOvnY-14">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-12" value="o motoboy chega no local de coleta" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-17" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-14" target="Mh_hcHjUJMdwgrzeOvnY-16">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-14" value="coleta a entrega" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="260" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-19" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-16" target="Mh_hcHjUJMdwgrzeOvnY-18">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-16" value="pilota até o local que o cliente desejou" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="120" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-21" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-18" target="Mh_hcHjUJMdwgrzeOvnY-20">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-18" value="entrega para o cliente" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-20" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-23" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-20" target="Mh_hcHjUJMdwgrzeOvnY-22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-20" value="pedido finalizado" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-160" y="520" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-22" value="fim" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-160" y="300" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-31" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-24" target="Mh_hcHjUJMdwgrzeOvnY-29">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-24" value="criam uma conta" style="whiteSpace=wrap;html=1;direction=west;" vertex="1" parent="1">
+          <mxGeometry x="-130" y="-70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-29" value="Fazem o login" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="10" y="-70" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-38" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-33" target="Mh_hcHjUJMdwgrzeOvnY-37">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-33" value="adicionam o local de entrega que desejam" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="90" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-40" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-37" target="Mh_hcHjUJMdwgrzeOvnY-39">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-37" value="o aplicativo é notificado" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="150" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-41" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-39" target="Mh_hcHjUJMdwgrzeOvnY-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-39" value="o aplicativo notifica a loja" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="290" y="10" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-45" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-42" target="Mh_hcHjUJMdwgrzeOvnY-44">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-42" value="o motoboy é notificado" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="360" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-46" value="" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;" edge="1" parent="1" source="Mh_hcHjUJMdwgrzeOvnY-44" target="Mh_hcHjUJMdwgrzeOvnY-12">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-44" value="vai até o local de coleta" style="whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="414" y="440" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-47" value="realizar cadastro" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-48" value="realizar login" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-380" y="710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-49" value="realizar compra" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="710" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-50" value="a empresa notifica a loja para o pedido" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-51" value="a empresa notifica o motoboy que irá fazer a entrega" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-380" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-52" value="a empresa notifica o motoboy sobre o local de entrega" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="820" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-53" value="realizar pedidos" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-510" y="940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-54" value="gestao de pedidos" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-380" y="940" width="120" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Mh_hcHjUJMdwgrzeOvnY-55" value="gestao de entregas para os motoboys" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+          <mxGeometry x="-250" y="940" width="120" height="60" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
